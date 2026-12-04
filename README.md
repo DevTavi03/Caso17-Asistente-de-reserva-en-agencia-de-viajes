@@ -68,3 +68,8 @@ caso17/
 ## Material de exposición
 
 El directorio [`docs`](docs/) contiene un guion en PDF que explica el flujo, las clases y una demostración sugerida.
+<img width="734" height="626" alt="Captura de pantalla 2026-12-03 213135" src="https://github.com/user-attachments/assets/0c8ad190-29d4-4b8d-b70b-84db27658f56" />
+
+<img width="734" height="627" alt="image" src="https://github.com/user-attachments/assets/c23d5944-6e23-4da7-9e0f-58817b983418" />
+
+
